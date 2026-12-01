@@ -3,7 +3,7 @@
   "scope": "all-clubs",
   "season": "2026/27",
   "source": "https://www.jleague.jp/j3/match/",
-  "checkedAt": "2026-11-30T23:43:10.914338+00:00",
+  "checkedAt": "2026-12-01T12:16:36.823181+00:00",
   "coverageFrom": "2026-08-08",
   "coverageThrough": "2027-07-31",
   "matches": [
@@ -1600,7 +1600,7 @@
     {
       "id": "2026112810",
       "date": "2026-11-28",
-      "time": "14:03",
+      "time": "14:00",
       "home": "高知",
       "away": "奈良",
       "status": "finished",
@@ -1609,7 +1609,7 @@
     {
       "id": "2026112914",
       "date": "2026-11-29",
-      "time": "13:03",
+      "time": "13:00",
       "home": "熊本",
       "away": "FC大阪",
       "status": "finished",
@@ -1618,7 +1618,7 @@
     {
       "id": "2026112915",
       "date": "2026-11-29",
-      "time": "14:03",
+      "time": "14:00",
       "home": "福島",
       "away": "鳥取",
       "status": "finished",
@@ -1627,34 +1627,34 @@
     {
       "id": "2026112916",
       "date": "2026-11-29",
-      "time": "14:03",
+      "time": "14:00",
       "home": "栃木SC",
       "away": "相模原",
       "status": "finished",
       "scheduledTime": "14:00"
     },
     {
-      "id": "2026112918",
-      "date": "2026-11-29",
-      "time": "14:03",
-      "home": "長野",
-      "away": "北九州",
-      "status": "finished",
-      "scheduledTime": "14:00"
-    },
-    {
       "id": "2026112917",
       "date": "2026-11-29",
-      "time": "14:04",
+      "time": "14:00",
       "home": "群馬",
       "away": "松本",
       "status": "finished",
       "scheduledTime": "14:00"
     },
     {
+      "id": "2026112918",
+      "date": "2026-11-29",
+      "time": "14:00",
+      "home": "長野",
+      "away": "北九州",
+      "status": "finished",
+      "scheduledTime": "14:00"
+    },
+    {
       "id": "2026112919",
       "date": "2026-11-29",
-      "time": "14:04",
+      "time": "14:00",
       "home": "金沢",
       "away": "岐阜",
       "status": "finished",
@@ -1663,7 +1663,7 @@
     {
       "id": "2026112920",
       "date": "2026-11-29",
-      "time": "14:04",
+      "time": "14:00",
       "home": "滋賀",
       "away": "愛媛",
       "status": "finished",
@@ -1672,7 +1672,7 @@
     {
       "id": "2026112921",
       "date": "2026-11-29",
-      "time": "14:04",
+      "time": "14:00",
       "home": "鹿児島",
       "away": "讃岐",
       "status": "finished",
@@ -1681,7 +1681,7 @@
     {
       "id": "2026112922",
       "date": "2026-11-29",
-      "time": "15:03",
+      "time": "15:00",
       "home": "琉球",
       "away": "山口",
       "status": "finished",

@@ -2,7 +2,7 @@
   "verified": true,
   "season": "2026/27",
   "source": "https://www.jleague.jp/j3/match/",
-  "checkedAt": "2026-11-30T23:43:10.915981+00:00",
+  "checkedAt": "2026-12-01T12:16:36.824827+00:00",
   "matches": [
     {
       "id": "2026081519",
@@ -166,7 +166,7 @@
     {
       "id": "2026112918",
       "date": "2026-11-29",
-      "time": "14:03",
+      "time": "14:00",
       "home": "長野",
       "away": "北九州",
       "status": "finished",
