@@ -3,7 +3,7 @@
   "scope": "all-clubs",
   "season": "2026/27",
   "source": "https://www.jleague.jp/j3/match/",
-  "checkedAt": "2026-12-05T23:16:32.810998+00:00",
+  "checkedAt": "2026-12-06T04:00:28.171160+00:00",
   "coverageFrom": "2026-08-08",
   "coverageThrough": "2027-07-31",
   "matches": [
@@ -1766,7 +1766,7 @@
     {
       "id": "2026120614",
       "date": "2026-12-06",
-      "time": "14:00",
+      "time": "15:00",
       "home": "愛媛",
       "away": "琉球",
       "status": "scheduled"
