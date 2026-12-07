@@ -4,7 +4,7 @@
   "club": "北九州",
   "season": "2026/27",
   "source": "https://www.jleague.jp/club/kitakyushu/",
-  "checkedAt": "2026-12-06T20:49:56.143632+00:00",
+  "checkedAt": "2026-12-07T08:46:19.695272+00:00",
   "statsUpdatedAt": null,
   "metrics": [
     {
@@ -6281,7 +6281,7 @@
     "expectedGoals": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals/search-list/",
-      "checkedAt": "2026-12-06T20:49:56.143632+00:00",
+      "checkedAt": "2026-12-07T08:46:19.695272+00:00",
       "updatedAt": "2026-12-01T17:58:00+09:00",
       "values": [
         {
@@ -6329,11 +6329,11 @@
           "value": 26.3
         },
         {
-          "club": "北九州",
+          "club": "長野",
           "value": 25.7
         },
         {
-          "club": "長野",
+          "club": "北九州",
           "value": 25.7
         },
         {
@@ -6369,7 +6369,7 @@
     "expectedGoalsAgainst": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals_against/search-list/",
-      "checkedAt": "2026-12-06T20:49:56.143632+00:00",
+      "checkedAt": "2026-12-07T08:46:19.695272+00:00",
       "updatedAt": "2026-12-01T17:58:00+09:00",
       "values": [
         {
@@ -6409,11 +6409,11 @@
           "value": 28.3
         },
         {
-          "club": "FC大阪",
+          "club": "長野",
           "value": 26
         },
         {
-          "club": "長野",
+          "club": "FC大阪",
           "value": 26
         },
         {
@@ -6457,7 +6457,7 @@
     "chancesCreated": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/chance_create/search-list/",
-      "checkedAt": "2026-12-06T20:49:56.143632+00:00",
+      "checkedAt": "2026-12-07T08:46:19.695272+00:00",
       "updatedAt": "2026-12-01T17:58:00+09:00",
       "values": [
         {
