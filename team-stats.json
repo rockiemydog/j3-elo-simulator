@@ -4,7 +4,7 @@
   "club": "北九州",
   "season": "2026/27",
   "source": "https://www.jleague.jp/club/kitakyushu/",
-  "checkedAt": "2026-12-07T08:46:19.695272+00:00",
+  "checkedAt": "2026-12-08T02:27:06.764224+00:00",
   "statsUpdatedAt": null,
   "metrics": [
     {
@@ -6281,7 +6281,7 @@
     "expectedGoals": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals/search-list/",
-      "checkedAt": "2026-12-07T08:46:19.695272+00:00",
+      "checkedAt": "2026-12-08T02:27:06.764224+00:00",
       "updatedAt": "2026-12-01T17:58:00+09:00",
       "values": [
         {
@@ -6369,7 +6369,7 @@
     "expectedGoalsAgainst": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals_against/search-list/",
-      "checkedAt": "2026-12-07T08:46:19.695272+00:00",
+      "checkedAt": "2026-12-08T02:27:06.764224+00:00",
       "updatedAt": "2026-12-01T17:58:00+09:00",
       "values": [
         {
@@ -6457,7 +6457,7 @@
     "chancesCreated": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/chance_create/search-list/",
-      "checkedAt": "2026-12-07T08:46:19.695272+00:00",
+      "checkedAt": "2026-12-08T02:27:06.764224+00:00",
       "updatedAt": "2026-12-01T17:58:00+09:00",
       "values": [
         {
