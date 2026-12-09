@@ -2093,6 +2093,97 @@
           "top6": 0
         }
       ]
+    },
+    {
+      "id": "412925ab86d929bfad038f95",
+      "sourceId": "9b9a272f71bb14c03d59c034",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "recordedAt": "2026-12-09T12:47:35.335Z",
+      "sourceUpdatedAt": "2026-12-09T12:47:27.065111+00:00",
+      "confirmed": 208,
+      "runs": 10000,
+      "clubs": [
+        {
+          "club": "相模原",
+          "top6": 97.84
+        },
+        {
+          "club": "FC大阪",
+          "top6": 94.01
+        },
+        {
+          "club": "山口",
+          "top6": 90.91
+        },
+        {
+          "club": "鹿児島",
+          "top6": 77.65
+        },
+        {
+          "club": "岐阜",
+          "top6": 71.57
+        },
+        {
+          "club": "奈良",
+          "top6": 57.53
+        },
+        {
+          "club": "金沢",
+          "top6": 33.85
+        },
+        {
+          "club": "琉球",
+          "top6": 19.46
+        },
+        {
+          "club": "栃木SC",
+          "top6": 15.68
+        },
+        {
+          "club": "長野",
+          "top6": 14.91
+        },
+        {
+          "club": "愛媛",
+          "top6": 11.8
+        },
+        {
+          "club": "熊本",
+          "top6": 8.19
+        },
+        {
+          "club": "福島",
+          "top6": 5.72
+        },
+        {
+          "club": "北九州",
+          "top6": 0.27
+        },
+        {
+          "club": "滋賀",
+          "top6": 0.24
+        },
+        {
+          "club": "松本",
+          "top6": 0.17
+        },
+        {
+          "club": "鳥取",
+          "top6": 0.18
+        },
+        {
+          "club": "讃岐",
+          "top6": 0.02
+        },
+        {
+          "club": "群馬",
+          "top6": 0
+        },
+        {
+          "club": "高知",
+          "top6": 0
+        }
+      ]
     }
   ],
   "predictions": [
@@ -6672,6 +6763,146 @@
         0.5156238460586084,
         0.20059253319739723,
         0.2837836207439943
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121211",
+      "home": "群馬",
+      "away": "鳥取",
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.509Z",
+      "probabilities": [
+        0.4363669285328045,
+        0.20592342296160562,
+        0.35770964850558995
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121212",
+      "home": "滋賀",
+      "away": "長野",
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.509Z",
+      "probabilities": [
+        0.4203227360438987,
+        0.20644171155846974,
+        0.37323555239763145
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121213",
+      "home": "北九州",
+      "away": "福島",
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.509Z",
+      "probabilities": [
+        0.424886599659754,
+        0.20632046973117427,
+        0.3687929306090716
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121214",
+      "home": "琉球",
+      "away": "奈良",
+      "kickoff": "2026-12-12T06:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.509Z",
+      "probabilities": [
+        0.44217705039223265,
+        0.20567268427842308,
+        0.35215026532934435
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121215",
+      "home": "FC大阪",
+      "away": "相模原",
+      "kickoff": "2026-12-12T06:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.509Z",
+      "probabilities": [
+        0.4577564679940253,
+        0.2048370319040636,
+        0.3374065001019112
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121312",
+      "home": "熊本",
+      "away": "金沢",
+      "kickoff": "2026-12-13T04:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.510Z",
+      "probabilities": [
+        0.43830707252366535,
+        0.20584339865022497,
+        0.3558495288261098
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121313",
+      "home": "栃木SC",
+      "away": "岐阜",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.510Z",
+      "probabilities": [
+        0.43822597680365594,
+        0.20584681803930888,
+        0.35592720515703524
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121314",
+      "home": "讃岐",
+      "away": "愛媛",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.510Z",
+      "probabilities": [
+        0.41873603022512657,
+        0.20647895059054674,
+        0.3747850191843265
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121315",
+      "home": "高知",
+      "away": "山口",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.510Z",
+      "probabilities": [
+        0.32542646339845066,
+        0.20397086375830642,
+        0.47060267284324286
+      ]
+    },
+    {
+      "snapshotId": "412925ab86d929bfad038f95",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121316",
+      "home": "鹿児島",
+      "away": "松本",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-09T12:47:36.511Z",
+      "probabilities": [
+        0.5521230636300147,
+        0.19482260278604857,
+        0.2530543335839367
       ]
     }
   ]
