@@ -4,7 +4,7 @@
   "club": "北九州",
   "season": "2026/27",
   "source": "https://www.jleague.jp/club/kitakyushu/",
-  "checkedAt": "2026-12-10T23:20:06.221314+00:00",
+  "checkedAt": "2026-12-11T15:34:52.002033+00:00",
   "statsUpdatedAt": null,
   "metrics": [
     {
@@ -130,7 +130,7 @@
       "unit": "点相当",
       "value": 27.4,
       "previous": null,
-      "rank": 9,
+      "rank": 10,
       "tied": false
     },
     {
@@ -4491,7 +4491,7 @@
       },
       {
         "club": "熊本",
-        "value": 502.1,
+        "value": 504.4,
         "rank": 5,
         "tied": false
       },
@@ -4515,7 +4515,7 @@
       },
       {
         "club": "山口",
-        "value": 450.4,
+        "value": 450.8,
         "rank": 9,
         "tied": false
       },
@@ -4607,15 +4607,15 @@
       },
       {
         "club": "熊本",
-        "value": 53.2,
+        "value": 53.3,
         "rank": 4,
-        "tied": true
+        "tied": false
       },
       {
         "club": "福島",
         "value": 53.2,
-        "rank": 4,
-        "tied": true
+        "rank": 5,
+        "tied": false
       },
       {
         "club": "北九州",
@@ -4637,7 +4637,7 @@
       },
       {
         "club": "山口",
-        "value": 49.8,
+        "value": 49.6,
         "rank": 9,
         "tied": false
       },
@@ -4777,7 +4777,7 @@
       },
       {
         "club": "山口",
-        "value": 21.3,
+        "value": 20.8,
         "rank": 12,
         "tied": false
       },
@@ -4794,16 +4794,16 @@
         "tied": false
       },
       {
-        "club": "岐阜",
-        "value": 16.4,
+        "club": "熊本",
+        "value": 16.8,
         "rank": 15,
-        "tied": true
+        "tied": false
       },
       {
-        "club": "熊本",
+        "club": "岐阜",
         "value": 16.4,
-        "rank": 15,
-        "tied": true
+        "rank": 16,
+        "tied": false
       },
       {
         "club": "愛媛",
@@ -4934,16 +4934,16 @@
         "tied": true
       },
       {
-        "club": "讃岐",
-        "value": 15,
+        "club": "山口",
+        "value": 16,
         "rank": 18,
-        "tied": true
+        "tied": false
       },
       {
-        "club": "山口",
+        "club": "讃岐",
         "value": 15,
-        "rank": 18,
-        "tied": true
+        "rank": 19,
+        "tied": false
       },
       {
         "club": "奈良",
@@ -5966,34 +5966,34 @@
         "tied": false
       },
       {
+        "club": "山口",
+        "value": 28.6,
+        "rank": 7,
+        "tied": true
+      },
+      {
         "club": "福島",
         "value": 28.6,
         "rank": 7,
-        "tied": false
+        "tied": true
       },
       {
         "club": "奈良",
         "value": 28,
-        "rank": 8,
+        "rank": 9,
         "tied": false
       },
       {
         "club": "北九州",
         "value": 27.4,
-        "rank": 9,
+        "rank": 10,
         "tied": false
       },
       {
         "club": "長野",
         "value": 27,
-        "rank": 10,
-        "tied": true
-      },
-      {
-        "club": "山口",
-        "value": 27,
-        "rank": 10,
-        "tied": true
+        "rank": 11,
+        "tied": false
       },
       {
         "club": "琉球",
@@ -6033,7 +6033,7 @@
       },
       {
         "club": "熊本",
-        "value": 21.8,
+        "value": 22.7,
         "rank": 18,
         "tied": false
       },
@@ -6059,7 +6059,7 @@
       },
       {
         "club": "熊本",
-        "value": 18.1,
+        "value": 19.7,
         "rank": 2,
         "tied": false
       },
@@ -6071,7 +6071,7 @@
       },
       {
         "club": "山口",
-        "value": 22.2,
+        "value": 23,
         "rank": 4,
         "tied": false
       },
@@ -6204,26 +6204,26 @@
         "tied": false
       },
       {
+        "club": "山口",
+        "value": 241,
+        "rank": 6,
+        "tied": false
+      },
+      {
         "club": "琉球",
         "value": 238,
-        "rank": 6,
+        "rank": 7,
+        "tied": false
+      },
+      {
+        "club": "熊本",
+        "value": 237,
+        "rank": 8,
         "tied": false
       },
       {
         "club": "相模原",
         "value": 230,
-        "rank": 7,
-        "tied": true
-      },
-      {
-        "club": "熊本",
-        "value": 230,
-        "rank": 7,
-        "tied": true
-      },
-      {
-        "club": "山口",
-        "value": 225,
         "rank": 9,
         "tied": false
       },
@@ -6299,8 +6299,8 @@
     "expectedGoals": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals/search-list/",
-      "checkedAt": "2026-12-10T23:20:06.221314+00:00",
-      "updatedAt": "2026-12-08T17:19:00+09:00",
+      "checkedAt": "2026-12-11T15:34:52.002033+00:00",
+      "updatedAt": "2026-12-11T14:17:00+09:00",
       "values": [
         {
           "club": "鹿児島",
@@ -6331,6 +6331,10 @@
           "value": 28.6
         },
         {
+          "club": "山口",
+          "value": 28.6
+        },
+        {
           "club": "奈良",
           "value": 28
         },
@@ -6340,10 +6344,6 @@
         },
         {
           "club": "長野",
-          "value": 27
-        },
-        {
-          "club": "山口",
           "value": 27
         },
         {
@@ -6372,7 +6372,7 @@
         },
         {
           "club": "熊本",
-          "value": 21.8
+          "value": 22.7
         },
         {
           "club": "群馬",
@@ -6387,8 +6387,8 @@
     "expectedGoalsAgainst": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals_against/search-list/",
-      "checkedAt": "2026-12-10T23:20:06.221314+00:00",
-      "updatedAt": "2026-12-08T17:19:00+09:00",
+      "checkedAt": "2026-12-11T15:34:52.002033+00:00",
+      "updatedAt": "2026-12-11T14:17:00+09:00",
       "values": [
         {
           "club": "鳥取",
@@ -6456,7 +6456,7 @@
         },
         {
           "club": "山口",
-          "value": 22.2
+          "value": 23
         },
         {
           "club": "栃木SC",
@@ -6464,7 +6464,7 @@
         },
         {
           "club": "熊本",
-          "value": 18.1
+          "value": 19.7
         },
         {
           "club": "岐阜",
@@ -6475,8 +6475,8 @@
     "chancesCreated": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/chance_create/search-list/",
-      "checkedAt": "2026-12-10T23:20:06.221314+00:00",
-      "updatedAt": "2026-12-08T17:19:00+09:00",
+      "checkedAt": "2026-12-11T15:34:52.002033+00:00",
+      "updatedAt": "2026-12-11T14:17:00+09:00",
       "values": [
         {
           "club": "福島",
@@ -6499,20 +6499,20 @@
           "value": 247
         },
         {
+          "club": "山口",
+          "value": 241
+        },
+        {
           "club": "琉球",
           "value": 238
         },
         {
+          "club": "熊本",
+          "value": 237
+        },
+        {
           "club": "相模原",
           "value": 230
-        },
-        {
-          "club": "熊本",
-          "value": 230
-        },
-        {
-          "club": "山口",
-          "value": 225
         },
         {
           "club": "愛媛",
