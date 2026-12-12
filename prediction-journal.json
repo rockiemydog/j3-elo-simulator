@@ -2184,6 +2184,97 @@
           "top6": 0
         }
       ]
+    },
+    {
+      "id": "1af175afe4a4de05a7c536dc",
+      "sourceId": "c0c25617ae081a9240224d7e",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "recordedAt": "2026-12-12T18:57:45.333Z",
+      "sourceUpdatedAt": "2026-12-12T18:57:37.791274+00:00",
+      "confirmed": 213,
+      "runs": 10000,
+      "clubs": [
+        {
+          "club": "相模原",
+          "top6": 98.21
+        },
+        {
+          "club": "FC大阪",
+          "top6": 92.76
+        },
+        {
+          "club": "山口",
+          "top6": 91.61
+        },
+        {
+          "club": "鹿児島",
+          "top6": 77.37
+        },
+        {
+          "club": "岐阜",
+          "top6": 70.53
+        },
+        {
+          "club": "奈良",
+          "top6": 43.68
+        },
+        {
+          "club": "金沢",
+          "top6": 33.21
+        },
+        {
+          "club": "琉球",
+          "top6": 28.97
+        },
+        {
+          "club": "長野",
+          "top6": 24.24
+        },
+        {
+          "club": "栃木SC",
+          "top6": 15.54
+        },
+        {
+          "club": "愛媛",
+          "top6": 11.19
+        },
+        {
+          "club": "熊本",
+          "top6": 7.68
+        },
+        {
+          "club": "福島",
+          "top6": 4.55
+        },
+        {
+          "club": "北九州",
+          "top6": 0.16
+        },
+        {
+          "club": "松本",
+          "top6": 0.18
+        },
+        {
+          "club": "滋賀",
+          "top6": 0.06
+        },
+        {
+          "club": "鳥取",
+          "top6": 0.04
+        },
+        {
+          "club": "讃岐",
+          "top6": 0.01
+        },
+        {
+          "club": "群馬",
+          "top6": 0.01
+        },
+        {
+          "club": "高知",
+          "top6": 0
+        }
+      ]
     }
   ],
   "predictions": [
@@ -6903,6 +6994,76 @@
         0.5521230636300147,
         0.19482260278604857,
         0.2530543335839367
+      ]
+    },
+    {
+      "snapshotId": "1af175afe4a4de05a7c536dc",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121312",
+      "home": "熊本",
+      "away": "金沢",
+      "kickoff": "2026-12-13T04:00:00.000Z",
+      "recordedAt": "2026-12-12T18:57:46.462Z",
+      "probabilities": [
+        0.4358240388492674,
+        0.210365364137364,
+        0.35381059701336853
+      ]
+    },
+    {
+      "snapshotId": "1af175afe4a4de05a7c536dc",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121313",
+      "home": "栃木SC",
+      "away": "岐阜",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-12T18:57:46.463Z",
+      "probabilities": [
+        0.43564246723560923,
+        0.21037317739978073,
+        0.35398435536461004
+      ]
+    },
+    {
+      "snapshotId": "1af175afe4a4de05a7c536dc",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121314",
+      "home": "讃岐",
+      "away": "愛媛",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-12T18:57:46.463Z",
+      "probabilities": [
+        0.4161968072780547,
+        0.21101513100572003,
+        0.37278806171622536
+      ]
+    },
+    {
+      "snapshotId": "1af175afe4a4de05a7c536dc",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121315",
+      "home": "高知",
+      "away": "山口",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-12T18:57:46.463Z",
+      "probabilities": [
+        0.32340688409632795,
+        0.20844814667914316,
+        0.46814496922452886
+      ]
+    },
+    {
+      "snapshotId": "1af175afe4a4de05a7c536dc",
+      "model": "elo-davidson-k20-home60-fixed-v1-375220550e04df9e",
+      "fixtureId": "2026121316",
+      "home": "鹿児島",
+      "away": "松本",
+      "kickoff": "2026-12-13T05:00:00.000Z",
+      "recordedAt": "2026-12-12T18:57:46.463Z",
+      "probabilities": [
+        0.5492700387938348,
+        0.19914470905193526,
+        0.25158525215422994
       ]
     }
   ]
