@@ -3,7 +3,7 @@
   "scope": "all-clubs",
   "season": "2026/27",
   "source": "https://www.jleague.jp/j3/match/",
-  "checkedAt": "2026-12-12T03:23:31.282939+00:00",
+  "checkedAt": "2026-12-12T18:57:43.971518+00:00",
   "coverageFrom": "2026-08-08",
   "coverageThrough": "2027-07-31",
   "matches": [
@@ -1779,42 +1779,47 @@
     {
       "id": "2026121211",
       "date": "2026-12-12",
-      "time": "14:00",
+      "time": "14:03",
       "home": "群馬",
       "away": "鳥取",
-      "status": "scheduled"
+      "status": "finished",
+      "scheduledTime": "14:00"
     },
     {
       "id": "2026121212",
       "date": "2026-12-12",
-      "time": "14:00",
+      "time": "14:03",
       "home": "滋賀",
       "away": "長野",
-      "status": "scheduled"
+      "status": "finished",
+      "scheduledTime": "14:00"
     },
     {
       "id": "2026121213",
       "date": "2026-12-12",
-      "time": "14:00",
+      "time": "14:03",
       "home": "北九州",
       "away": "福島",
-      "status": "scheduled"
+      "status": "finished",
+      "scheduledTime": "14:00"
     },
     {
       "id": "2026121214",
       "date": "2026-12-12",
-      "time": "15:00",
+      "time": "15:03",
       "home": "琉球",
       "away": "奈良",
-      "status": "scheduled"
+      "status": "finished",
+      "scheduledTime": "15:00"
     },
     {
       "id": "2026121215",
       "date": "2026-12-12",
-      "time": "15:00",
+      "time": "15:33",
       "home": "FC大阪",
       "away": "相模原",
-      "status": "scheduled"
+      "status": "finished",
+      "scheduledTime": "15:00"
     },
     {
       "id": "2026121312",
