@@ -4,7 +4,7 @@
   "club": "北九州",
   "season": "2026/27",
   "source": "https://www.jleague.jp/club/kitakyushu/",
-  "checkedAt": "2026-12-11T15:34:52.002033+00:00",
+  "checkedAt": "2026-12-12T09:51:22.184079+00:00",
   "statsUpdatedAt": null,
   "metrics": [
     {
@@ -65,7 +65,7 @@
       "key": "shotsPg",
       "label": "1試合平均シュート数",
       "unit": "本／試合",
-      "value": 12.714285714285714,
+      "value": 12.818181818181818,
       "previous": null,
       "rank": 13,
       "tied": false
@@ -74,7 +74,7 @@
       "key": "shotConversion",
       "label": "シュート決定率",
       "unit": "％",
-      "value": 9.737827715355806,
+      "value": 9.929078014184396,
       "previous": null,
       "rank": 12,
       "tied": false
@@ -83,16 +83,16 @@
       "key": "concededPg",
       "label": "1試合平均失点",
       "unit": "点／試合",
-      "value": 1.5714285714285714,
+      "value": 1.5909090909090908,
       "previous": null,
       "rank": 14,
-      "tied": false
+      "tied": true
     },
     {
       "key": "shotsAgainstPg",
       "label": "1試合平均被シュート数",
       "unit": "本／試合",
-      "value": 13.523809523809524,
+      "value": 13.590909090909092,
       "previous": null,
       "rank": 13,
       "tied": false
@@ -101,25 +101,25 @@
       "key": "ckPg",
       "label": "1試合平均CK数",
       "unit": "本／試合",
-      "value": 5.0476190476190474,
+      "value": 4.909090909090909,
       "previous": null,
-      "rank": 9,
-      "tied": false
+      "rank": 12,
+      "tied": true
     },
     {
       "key": "cleanSheetRate",
       "label": "無失点試合率",
       "unit": "％",
-      "value": 14.285714285714286,
+      "value": 13.636363636363637,
       "previous": null,
-      "rank": 19,
-      "tied": true
+      "rank": 20,
+      "tied": false
     },
     {
       "key": "shotsAgainstTotal",
       "label": "被シュート総数",
       "unit": "本",
-      "value": 284,
+      "value": 299,
       "previous": null,
       "rank": 14,
       "tied": false
@@ -341,17 +341,26 @@
       "ga": 2,
       "shots": 15,
       "ck": 8
+    },
+    {
+      "id": "2026121213",
+      "date": "2026-12-12",
+      "opponent": "福島",
+      "gf": 2,
+      "ga": 2,
+      "shots": 15,
+      "ck": 2
     }
   ],
   "sample": {
-    "played": 21,
-    "goals": 26,
-    "conceded": 33,
-    "shots": 267,
-    "ck": 106,
+    "played": 22,
+    "goals": 28,
+    "conceded": 35,
+    "shots": 282,
+    "ck": 108,
     "cleanSheets": 3,
-    "shotsAgainst": 284,
-    "through": "2026-12-05"
+    "shotsAgainst": 299,
+    "through": "2026-12-12"
   },
   "samples": {
     "岐阜": {
@@ -385,54 +394,54 @@
       "through": "2026-12-06"
     },
     "相模原": {
-      "played": 21,
-      "goals": 38,
-      "conceded": 16,
-      "shots": 335,
-      "ck": 139,
+      "played": 22,
+      "goals": 39,
+      "conceded": 17,
+      "shots": 352,
+      "ck": 142,
       "cleanSheets": 10,
-      "shotsAgainst": 259,
-      "through": "2026-12-05"
+      "shotsAgainst": 274,
+      "through": "2026-12-12"
     },
     "鳥取": {
-      "played": 21,
+      "played": 22,
       "goals": 20,
-      "conceded": 34,
-      "shots": 234,
-      "ck": 93,
+      "conceded": 35,
+      "shots": 242,
+      "ck": 97,
       "cleanSheets": 6,
-      "shotsAgainst": 325,
-      "through": "2026-12-06"
+      "shotsAgainst": 334,
+      "through": "2026-12-12"
     },
     "FC大阪": {
-      "played": 21,
-      "goals": 37,
-      "conceded": 20,
-      "shots": 274,
-      "ck": 102,
+      "played": 22,
+      "goals": 38,
+      "conceded": 21,
+      "shots": 289,
+      "ck": 108,
       "cleanSheets": 6,
-      "shotsAgainst": 260,
-      "through": "2026-12-06"
+      "shotsAgainst": 277,
+      "through": "2026-12-12"
     },
     "長野": {
-      "played": 21,
-      "goals": 28,
+      "played": 22,
+      "goals": 29,
       "conceded": 26,
-      "shots": 272,
-      "ck": 100,
-      "cleanSheets": 6,
-      "shotsAgainst": 281,
-      "through": "2026-12-06"
+      "shots": 286,
+      "ck": 110,
+      "cleanSheets": 7,
+      "shotsAgainst": 290,
+      "through": "2026-12-12"
     },
     "滋賀": {
-      "played": 21,
+      "played": 22,
       "goals": 23,
-      "conceded": 32,
-      "shots": 260,
-      "ck": 104,
+      "conceded": 33,
+      "shots": 269,
+      "ck": 111,
       "cleanSheets": 5,
-      "shotsAgainst": 310,
-      "through": "2026-12-05"
+      "shotsAgainst": 324,
+      "through": "2026-12-12"
     },
     "熊本": {
       "played": 21,
@@ -455,14 +464,14 @@
       "through": "2026-12-05"
     },
     "琉球": {
-      "played": 20,
-      "goals": 32,
-      "conceded": 28,
-      "shots": 263,
-      "ck": 93,
+      "played": 21,
+      "goals": 35,
+      "conceded": 30,
+      "shots": 278,
+      "ck": 98,
       "cleanSheets": 5,
-      "shotsAgainst": 262,
-      "through": "2026-11-29"
+      "shotsAgainst": 276,
+      "through": "2026-12-12"
     },
     "讃岐": {
       "played": 20,
@@ -485,14 +494,14 @@
       "through": "2026-12-09"
     },
     "奈良": {
-      "played": 21,
-      "goals": 37,
-      "conceded": 30,
-      "shots": 293,
-      "ck": 114,
+      "played": 22,
+      "goals": 39,
+      "conceded": 33,
+      "shots": 307,
+      "ck": 122,
       "cleanSheets": 6,
-      "shotsAgainst": 286,
-      "through": "2026-12-06"
+      "shotsAgainst": 301,
+      "through": "2026-12-12"
     },
     "高知": {
       "played": 21,
@@ -505,14 +514,14 @@
       "through": "2026-12-05"
     },
     "北九州": {
-      "played": 21,
-      "goals": 26,
-      "conceded": 33,
-      "shots": 267,
-      "ck": 106,
+      "played": 22,
+      "goals": 28,
+      "conceded": 35,
+      "shots": 282,
+      "ck": 108,
       "cleanSheets": 3,
-      "shotsAgainst": 284,
-      "through": "2026-12-05"
+      "shotsAgainst": 299,
+      "through": "2026-12-12"
     },
     "松本": {
       "played": 21,
@@ -535,24 +544,24 @@
       "through": "2026-12-06"
     },
     "群馬": {
-      "played": 21,
-      "goals": 18,
+      "played": 22,
+      "goals": 19,
       "conceded": 41,
-      "shots": 210,
-      "ck": 79,
-      "cleanSheets": 3,
-      "shotsAgainst": 338,
-      "through": "2026-12-05"
+      "shots": 219,
+      "ck": 83,
+      "cleanSheets": 4,
+      "shotsAgainst": 346,
+      "through": "2026-12-12"
     },
     "福島": {
-      "played": 20,
-      "goals": 37,
-      "conceded": 37,
-      "shots": 266,
-      "ck": 107,
+      "played": 21,
+      "goals": 39,
+      "conceded": 39,
+      "shots": 281,
+      "ck": 113,
       "cleanSheets": 3,
-      "shotsAgainst": 293,
-      "through": "2026-11-29"
+      "shotsAgainst": 308,
+      "through": "2026-12-12"
     }
   },
   "matchLogs": {
@@ -1309,6 +1318,15 @@
         "ga": 0,
         "shots": 27,
         "ck": 6
+      },
+      {
+        "id": "2026121215",
+        "date": "2026-12-12",
+        "opponent": "FC大阪",
+        "gf": 1,
+        "ga": 1,
+        "shots": 17,
+        "ck": 3
       }
     ],
     "鳥取": [
@@ -1499,6 +1517,15 @@
         "gf": 1,
         "ga": 0,
         "shots": 11,
+        "ck": 4
+      },
+      {
+        "id": "2026121211",
+        "date": "2026-12-12",
+        "opponent": "群馬",
+        "gf": 0,
+        "ga": 1,
+        "shots": 8,
         "ck": 4
       }
     ],
@@ -1691,6 +1718,15 @@
         "ga": 2,
         "shots": 9,
         "ck": 5
+      },
+      {
+        "id": "2026121215",
+        "date": "2026-12-12",
+        "opponent": "相模原",
+        "gf": 1,
+        "ga": 1,
+        "shots": 15,
+        "ck": 6
       }
     ],
     "長野": [
@@ -1882,6 +1918,15 @@
         "ga": 2,
         "shots": 17,
         "ck": 4
+      },
+      {
+        "id": "2026121212",
+        "date": "2026-12-12",
+        "opponent": "滋賀",
+        "gf": 1,
+        "ga": 0,
+        "shots": 14,
+        "ck": 10
       }
     ],
     "滋賀": [
@@ -2073,6 +2118,15 @@
         "ga": 0,
         "shots": 5,
         "ck": 1
+      },
+      {
+        "id": "2026121212",
+        "date": "2026-12-12",
+        "opponent": "長野",
+        "gf": 0,
+        "ga": 1,
+        "shots": 9,
+        "ck": 7
       }
     ],
     "熊本": [
@@ -2637,6 +2691,15 @@
         "ga": 2,
         "shots": 14,
         "ck": 1
+      },
+      {
+        "id": "2026121214",
+        "date": "2026-12-12",
+        "opponent": "奈良",
+        "gf": 3,
+        "ga": 2,
+        "shots": 15,
+        "ck": 5
       }
     ],
     "讃岐": [
@@ -3201,6 +3264,15 @@
         "ga": 2,
         "shots": 17,
         "ck": 8
+      },
+      {
+        "id": "2026121214",
+        "date": "2026-12-12",
+        "opponent": "琉球",
+        "gf": 2,
+        "ga": 3,
+        "shots": 14,
+        "ck": 8
       }
     ],
     "高知": [
@@ -3583,6 +3655,15 @@
         "ga": 2,
         "shots": 15,
         "ck": 8
+      },
+      {
+        "id": "2026121213",
+        "date": "2026-12-12",
+        "opponent": "福島",
+        "gf": 2,
+        "ga": 2,
+        "shots": 15,
+        "ck": 2
       }
     ],
     "松本": [
@@ -4156,6 +4237,15 @@
         "ga": 3,
         "shots": 5,
         "ck": 3
+      },
+      {
+        "id": "2026121211",
+        "date": "2026-12-12",
+        "opponent": "鳥取",
+        "gf": 1,
+        "ga": 0,
+        "shots": 9,
+        "ck": 4
       }
     ],
     "福島": [
@@ -4338,6 +4428,15 @@
         "ga": 0,
         "shots": 14,
         "ck": 5
+      },
+      {
+        "id": "2026121213",
+        "date": "2026-12-12",
+        "opponent": "北九州",
+        "gf": 2,
+        "ga": 2,
+        "shots": 15,
+        "ck": 6
       }
     ]
   },
@@ -5077,7 +5176,7 @@
     "shotsPg": [
       {
         "club": "相模原",
-        "value": 15.952380952380953,
+        "value": 16.0,
         "rank": 1,
         "tied": false
       },
@@ -5101,7 +5200,7 @@
       },
       {
         "club": "奈良",
-        "value": 13.952380952380953,
+        "value": 13.954545454545455,
         "rank": 5,
         "tied": false
       },
@@ -5112,32 +5211,32 @@
         "tied": false
       },
       {
-        "club": "岐阜",
-        "value": 13.333333333333334,
+        "club": "福島",
+        "value": 13.380952380952381,
         "rank": 7,
         "tied": false
       },
       {
-        "club": "福島",
-        "value": 13.3,
+        "club": "岐阜",
+        "value": 13.333333333333334,
         "rank": 8,
         "tied": false
       },
       {
         "club": "琉球",
-        "value": 13.15,
+        "value": 13.238095238095237,
         "rank": 9,
         "tied": false
       },
       {
         "club": "FC大阪",
-        "value": 13.047619047619047,
+        "value": 13.136363636363637,
         "rank": 10,
         "tied": false
       },
       {
         "club": "長野",
-        "value": 12.952380952380953,
+        "value": 13.0,
         "rank": 11,
         "tied": false
       },
@@ -5149,7 +5248,7 @@
       },
       {
         "club": "北九州",
-        "value": 12.714285714285714,
+        "value": 12.818181818181818,
         "rank": 13,
         "tied": false
       },
@@ -5160,14 +5259,14 @@
         "tied": false
       },
       {
-        "club": "滋賀",
-        "value": 12.380952380952381,
+        "club": "松本",
+        "value": 12.285714285714286,
         "rank": 15,
         "tied": false
       },
       {
-        "club": "松本",
-        "value": 12.285714285714286,
+        "club": "滋賀",
+        "value": 12.227272727272727,
         "rank": 16,
         "tied": false
       },
@@ -5185,13 +5284,13 @@
       },
       {
         "club": "鳥取",
-        "value": 11.142857142857142,
+        "value": 11.0,
         "rank": 19,
         "tied": false
       },
       {
         "club": "群馬",
-        "value": 10.0,
+        "value": 9.954545454545455,
         "rank": 20,
         "tied": false
       }
@@ -5199,13 +5298,13 @@
     "shotConversion": [
       {
         "club": "福島",
-        "value": 13.909774436090226,
+        "value": 13.87900355871886,
         "rank": 1,
         "tied": false
       },
       {
         "club": "FC大阪",
-        "value": 13.503649635036496,
+        "value": 13.14878892733564,
         "rank": 2,
         "tied": false
       },
@@ -5217,13 +5316,13 @@
       },
       {
         "club": "奈良",
-        "value": 12.627986348122867,
+        "value": 12.703583061889251,
         "rank": 4,
         "tied": false
       },
       {
         "club": "琉球",
-        "value": 12.167300380228136,
+        "value": 12.589928057553957,
         "rank": 5,
         "tied": false
       },
@@ -5234,14 +5333,14 @@
         "tied": false
       },
       {
-        "club": "相模原",
-        "value": 11.343283582089553,
+        "club": "金沢",
+        "value": 11.146496815286625,
         "rank": 7,
         "tied": false
       },
       {
-        "club": "金沢",
-        "value": 11.146496815286625,
+        "club": "相模原",
+        "value": 11.079545454545455,
         "rank": 8,
         "tied": false
       },
@@ -5253,7 +5352,7 @@
       },
       {
         "club": "長野",
-        "value": 10.294117647058824,
+        "value": 10.13986013986014,
         "rank": 10,
         "tied": false
       },
@@ -5265,7 +5364,7 @@
       },
       {
         "club": "北九州",
-        "value": 9.737827715355806,
+        "value": 9.929078014184396,
         "rank": 12,
         "tied": false
       },
@@ -5282,20 +5381,20 @@
         "tied": false
       },
       {
-        "club": "滋賀",
-        "value": 8.846153846153847,
+        "club": "群馬",
+        "value": 8.67579908675799,
         "rank": 15,
         "tied": false
       },
       {
-        "club": "群馬",
-        "value": 8.571428571428571,
+        "club": "滋賀",
+        "value": 8.550185873605948,
         "rank": 16,
         "tied": false
       },
       {
         "club": "鳥取",
-        "value": 8.547008547008547,
+        "value": 8.264462809917354,
         "rank": 17,
         "tied": false
       },
@@ -5321,7 +5420,7 @@
     "concededPg": [
       {
         "club": "相模原",
-        "value": 0.7619047619047619,
+        "value": 0.7727272727272727,
         "rank": 1,
         "tied": false
       },
@@ -5345,7 +5444,7 @@
       },
       {
         "club": "FC大阪",
-        "value": 0.9523809523809523,
+        "value": 0.9545454545454546,
         "rank": 5,
         "tied": false
       },
@@ -5356,58 +5455,58 @@
         "tied": false
       },
       {
+        "club": "長野",
+        "value": 1.1818181818181819,
+        "rank": 7,
+        "tied": false
+      },
+      {
         "club": "鹿児島",
         "value": 1.1904761904761905,
-        "rank": 7,
+        "rank": 8,
         "tied": true
       },
       {
         "club": "金沢",
         "value": 1.1904761904761905,
-        "rank": 7,
-        "tied": true
-      },
-      {
-        "club": "長野",
-        "value": 1.2380952380952381,
-        "rank": 9,
+        "rank": 8,
         "tied": true
       },
       {
         "club": "松本",
         "value": 1.2380952380952381,
-        "rank": 9,
-        "tied": true
+        "rank": 10,
+        "tied": false
       },
       {
         "club": "琉球",
-        "value": 1.4,
+        "value": 1.4285714285714286,
         "rank": 11,
         "tied": false
       },
       {
-        "club": "奈良",
-        "value": 1.4285714285714286,
-        "rank": 12,
-        "tied": false
-      },
-      {
         "club": "滋賀",
-        "value": 1.5238095238095237,
-        "rank": 13,
-        "tied": false
+        "value": 1.5,
+        "rank": 12,
+        "tied": true
       },
       {
-        "club": "北九州",
-        "value": 1.5714285714285714,
-        "rank": 14,
-        "tied": false
+        "club": "奈良",
+        "value": 1.5,
+        "rank": 12,
+        "tied": true
       },
       {
         "club": "鳥取",
-        "value": 1.619047619047619,
-        "rank": 15,
-        "tied": false
+        "value": 1.5909090909090908,
+        "rank": 14,
+        "tied": true
+      },
+      {
+        "club": "北九州",
+        "value": 1.5909090909090908,
+        "rank": 14,
+        "tied": true
       },
       {
         "club": "愛媛",
@@ -5423,21 +5522,21 @@
       },
       {
         "club": "福島",
-        "value": 1.85,
+        "value": 1.8571428571428572,
         "rank": 18,
+        "tied": false
+      },
+      {
+        "club": "群馬",
+        "value": 1.8636363636363635,
+        "rank": 19,
         "tied": false
       },
       {
         "club": "高知",
         "value": 1.9523809523809523,
-        "rank": 19,
-        "tied": true
-      },
-      {
-        "club": "群馬",
-        "value": 1.9523809523809523,
-        "rank": 19,
-        "tied": true
+        "rank": 20,
+        "tied": false
       }
     ],
     "shotsAgainstPg": [
@@ -5473,13 +5572,13 @@
       },
       {
         "club": "相模原",
-        "value": 12.333333333333334,
+        "value": 12.454545454545455,
         "rank": 6,
         "tied": false
       },
       {
         "club": "FC大阪",
-        "value": 12.380952380952381,
+        "value": 12.590909090909092,
         "rank": 7,
         "tied": false
       },
@@ -5503,25 +5602,25 @@
       },
       {
         "club": "琉球",
-        "value": 13.1,
+        "value": 13.142857142857142,
         "rank": 11,
         "tied": false
       },
       {
         "club": "長野",
-        "value": 13.380952380952381,
+        "value": 13.181818181818182,
         "rank": 12,
         "tied": false
       },
       {
         "club": "北九州",
-        "value": 13.523809523809524,
+        "value": 13.590909090909092,
         "rank": 13,
         "tied": false
       },
       {
         "club": "奈良",
-        "value": 13.619047619047619,
+        "value": 13.681818181818182,
         "rank": 14,
         "tied": false
       },
@@ -5533,45 +5632,45 @@
       },
       {
         "club": "福島",
-        "value": 14.65,
+        "value": 14.666666666666666,
         "rank": 16,
         "tied": false
       },
       {
         "club": "滋賀",
-        "value": 14.761904761904763,
+        "value": 14.727272727272727,
         "rank": 17,
+        "tied": false
+      },
+      {
+        "club": "鳥取",
+        "value": 15.181818181818182,
+        "rank": 18,
         "tied": false
       },
       {
         "club": "讃岐",
         "value": 15.25,
-        "rank": 18,
-        "tied": false
-      },
-      {
-        "club": "鳥取",
-        "value": 15.476190476190476,
         "rank": 19,
         "tied": false
       },
       {
         "club": "群馬",
-        "value": 16.095238095238095,
+        "value": 15.727272727272727,
         "rank": 20,
         "tied": false
       }
     ],
     "ckPg": [
       {
-        "club": "相模原",
-        "value": 6.619047619047619,
+        "club": "松本",
+        "value": 6.571428571428571,
         "rank": 1,
         "tied": false
       },
       {
-        "club": "松本",
-        "value": 6.571428571428571,
+        "club": "相模原",
+        "value": 6.454545454545454,
         "rank": 2,
         "tied": false
       },
@@ -5601,69 +5700,69 @@
       },
       {
         "club": "奈良",
-        "value": 5.428571428571429,
+        "value": 5.545454545454546,
         "rank": 7,
         "tied": false
       },
       {
         "club": "福島",
-        "value": 5.35,
+        "value": 5.380952380952381,
         "rank": 8,
         "tied": false
       },
       {
-        "club": "北九州",
-        "value": 5.0476190476190474,
+        "club": "滋賀",
+        "value": 5.045454545454546,
         "rank": 9,
         "tied": false
+      },
+      {
+        "club": "長野",
+        "value": 5.0,
+        "rank": 10,
+        "tied": true
       },
       {
         "club": "熊本",
         "value": 5.0,
         "rank": 10,
-        "tied": false
-      },
-      {
-        "club": "滋賀",
-        "value": 4.9523809523809526,
-        "rank": 11,
-        "tied": false
+        "tied": true
       },
       {
         "club": "FC大阪",
-        "value": 4.857142857142857,
+        "value": 4.909090909090909,
         "rank": 12,
-        "tied": false
+        "tied": true
+      },
+      {
+        "club": "北九州",
+        "value": 4.909090909090909,
+        "rank": 12,
+        "tied": true
       },
       {
         "club": "讃岐",
         "value": 4.85,
-        "rank": 13,
-        "tied": false
-      },
-      {
-        "club": "長野",
-        "value": 4.761904761904762,
         "rank": 14,
         "tied": false
       },
       {
         "club": "琉球",
-        "value": 4.65,
+        "value": 4.666666666666667,
         "rank": 15,
         "tied": false
-      },
-      {
-        "club": "鳥取",
-        "value": 4.428571428571429,
-        "rank": 16,
-        "tied": true
       },
       {
         "club": "高知",
         "value": 4.428571428571429,
         "rank": 16,
-        "tied": true
+        "tied": false
+      },
+      {
+        "club": "鳥取",
+        "value": 4.409090909090909,
+        "rank": 17,
+        "tied": false
       },
       {
         "club": "金沢",
@@ -5679,7 +5778,7 @@
       },
       {
         "club": "群馬",
-        "value": 3.761904761904762,
+        "value": 3.772727272727273,
         "rank": 20,
         "tied": false
       }
@@ -5693,7 +5792,7 @@
       },
       {
         "club": "相模原",
-        "value": 47.61904761904762,
+        "value": 45.45454545454545,
         "rank": 2,
         "tied": false
       },
@@ -5722,58 +5821,58 @@
         "tied": false
       },
       {
-        "club": "鳥取",
-        "value": 28.571428571428573,
-        "rank": 7,
-        "tied": true
-      },
-      {
-        "club": "FC大阪",
-        "value": 28.571428571428573,
-        "rank": 7,
-        "tied": true
-      },
-      {
         "club": "長野",
-        "value": 28.571428571428573,
+        "value": 31.818181818181817,
         "rank": 7,
-        "tied": true
-      },
-      {
-        "club": "奈良",
-        "value": 28.571428571428573,
-        "rank": 7,
-        "tied": true
+        "tied": false
       },
       {
         "club": "金沢",
         "value": 28.571428571428573,
-        "rank": 7,
+        "rank": 8,
+        "tied": false
+      },
+      {
+        "club": "鳥取",
+        "value": 27.272727272727273,
+        "rank": 9,
         "tied": true
       },
       {
-        "club": "琉球",
-        "value": 25.0,
-        "rank": 12,
+        "club": "FC大阪",
+        "value": 27.272727272727273,
+        "rank": 9,
+        "tied": true
+      },
+      {
+        "club": "奈良",
+        "value": 27.272727272727273,
+        "rank": 9,
         "tied": true
       },
       {
         "club": "讃岐",
         "value": 25.0,
         "rank": 12,
-        "tied": true
+        "tied": false
       },
       {
-        "club": "滋賀",
+        "club": "琉球",
         "value": 23.80952380952381,
-        "rank": 14,
+        "rank": 13,
         "tied": true
       },
       {
         "club": "高知",
         "value": 23.80952380952381,
-        "rank": 14,
+        "rank": 13,
         "tied": true
+      },
+      {
+        "club": "滋賀",
+        "value": 22.727272727272727,
+        "rank": 15,
+        "tied": false
       },
       {
         "club": "愛媛",
@@ -5788,22 +5887,22 @@
         "tied": false
       },
       {
-        "club": "福島",
-        "value": 15.0,
+        "club": "群馬",
+        "value": 18.181818181818183,
         "rank": 18,
         "tied": false
       },
       {
-        "club": "北九州",
+        "club": "福島",
         "value": 14.285714285714286,
         "rank": 19,
-        "tied": true
+        "tied": false
       },
       {
-        "club": "群馬",
-        "value": 14.285714285714286,
-        "rank": 19,
-        "tied": true
+        "club": "北九州",
+        "value": 13.636363636363637,
+        "rank": 20,
+        "tied": false
       }
     ],
     "shotsAgainstTotal": [
@@ -5838,40 +5937,40 @@
         "tied": false
       },
       {
-        "club": "相模原",
-        "value": 259,
-        "rank": 6,
-        "tied": false
-      },
-      {
-        "club": "FC大阪",
-        "value": 260,
-        "rank": 7,
-        "tied": false
-      },
-      {
-        "club": "琉球",
-        "value": 262,
-        "rank": 8,
-        "tied": false
-      },
-      {
         "club": "高知",
         "value": 265,
-        "rank": 9,
+        "rank": 6,
         "tied": false
       },
       {
         "club": "松本",
         "value": 272,
-        "rank": 10,
+        "rank": 7,
         "tied": true
       },
       {
         "club": "金沢",
         "value": 272,
-        "rank": 10,
+        "rank": 7,
         "tied": true
+      },
+      {
+        "club": "相模原",
+        "value": 274,
+        "rank": 9,
+        "tied": false
+      },
+      {
+        "club": "琉球",
+        "value": 276,
+        "rank": 10,
+        "tied": false
+      },
+      {
+        "club": "FC大阪",
+        "value": 277,
+        "rank": 11,
+        "tied": false
       },
       {
         "club": "愛媛",
@@ -5881,49 +5980,49 @@
       },
       {
         "club": "長野",
-        "value": 281,
+        "value": 290,
         "rank": 13,
         "tied": false
       },
       {
         "club": "北九州",
-        "value": 284,
+        "value": 299,
         "rank": 14,
         "tied": false
       },
       {
         "club": "奈良",
-        "value": 286,
+        "value": 301,
         "rank": 15,
-        "tied": false
-      },
-      {
-        "club": "福島",
-        "value": 293,
-        "rank": 16,
         "tied": false
       },
       {
         "club": "讃岐",
         "value": 305,
+        "rank": 16,
+        "tied": false
+      },
+      {
+        "club": "福島",
+        "value": 308,
         "rank": 17,
         "tied": false
       },
       {
         "club": "滋賀",
-        "value": 310,
+        "value": 324,
         "rank": 18,
         "tied": false
       },
       {
         "club": "鳥取",
-        "value": 325,
+        "value": 334,
         "rank": 19,
         "tied": false
       },
       {
         "club": "群馬",
-        "value": 338,
+        "value": 346,
         "rank": 20,
         "tied": false
       }
@@ -6299,7 +6398,7 @@
     "expectedGoals": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals/search-list/",
-      "checkedAt": "2026-12-11T15:34:52.002033+00:00",
+      "checkedAt": "2026-12-12T09:51:22.184079+00:00",
       "updatedAt": "2026-12-11T14:17:00+09:00",
       "values": [
         {
@@ -6387,7 +6486,7 @@
     "expectedGoalsAgainst": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/expected_goals_against/search-list/",
-      "checkedAt": "2026-12-11T15:34:52.002033+00:00",
+      "checkedAt": "2026-12-12T09:51:22.184079+00:00",
       "updatedAt": "2026-12-11T14:17:00+09:00",
       "values": [
         {
@@ -6475,7 +6574,7 @@
     "chancesCreated": {
       "season": "2026/27",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/chance_create/search-list/",
-      "checkedAt": "2026-12-11T15:34:52.002033+00:00",
+      "checkedAt": "2026-12-12T09:51:22.184079+00:00",
       "updatedAt": "2026-12-11T14:17:00+09:00",
       "values": [
         {
