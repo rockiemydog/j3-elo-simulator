@@ -21,7 +21,7 @@ body.gd-view #trialInput,body.gd-view #trialInput+h3,body.gd-view #scenarios,bod
 <meta name="theme-color" content="#14213d">
 <link rel="stylesheet" href="giravanz-theme.css?v=20261006-1">
 <link rel="stylesheet" href="forecast-insights.css?v=4acffcdd2e3a">
-<link rel="stylesheet" href="dashboard.css?v=20261117-official-wordmark">
+<link rel="stylesheet" href="dashboard.css?v=1611fa497ef0">
 </head>
 <body>
 <main class="shell">
@@ -36,6 +36,14 @@ body.gd-view #trialInput,body.gd-view #trialInput+h3,body.gd-view #scenarios,bod
   <section id="dashboardSection" class="dashboard-only" aria-label="北九州ダッシュボード" hidden>
     <div class="dash-toolbar"><div><span class="dash-mode">公式結果ベース</span><span id="dashDataDate" class="dash-data-date"></span></div><div><a class="dash-menu" href="#dashboardLinks">詳細ページを開く ↓</a><button class="dash-refresh" id="refreshDashboard" type="button">最新結果・日程を確認</button></div></div>
     <div class="dash-stats" aria-label="北九州の公式成績"><div class="dash-stat"><span>現在順位</span><strong id="dashRank">—</strong><small>公式確定結果から集計</small></div><div class="dash-stat"><span>現在勝点</span><strong id="dashPoints">—</strong><small id="dashRecord"></small></div><div class="dash-stat"><span>残り試合</span><strong id="dashRemaining">—</strong><small id="dashPlayed"></small></div><div class="dash-stat"><span>現在6位との勝点差</span><strong id="dashGap">—</strong><small id="dashSixth"></small></div></div>
+    <article class="dash-card dash-radar" id="dashTeamRadar" aria-labelledby="dashRadarTitle">
+      <div class="dash-card-head"><div><span class="dash-label">TEAM STATS · 2026/27 J3</span><h2 id="dashRadarTitle">北九州と対戦相手の比較</h2></div><button class="dash-refresh" id="dashRadarRefresh" type="button">スタッツを再読込</button></div>
+      <div class="dash-radar-controls"><label>比較する対戦相手<select id="dashRadarOpponent"><option value="">公式日程を確認中</option></select></label><label><input type="checkbox" id="dashRadarOther" checked>対戦相手を重ねる</label><label><input type="checkbox" id="dashRadarMean" checked>J3平均を重ねる</label></div>
+      <p class="dash-muted" id="dashRadarUpdated"></p><p class="dash-muted" id="dashRadarStatus" role="status"></p>
+      <div class="dash-radar-board"><div class="dash-radar-heading"><strong>ギラヴァンツ北九州</strong><span id="dashRadarVs"></span></div><div id="dashRadarPlot"><p class="dash-radar-loading">公式スタッツを読み込み中…</p></div><div id="dashRadarLegend" class="dash-radar-legend"></div><p class="dash-radar-scale">中心0 ／ 外周100＝項目ごとのJ3最大値（25刻み）</p></div>
+      <details class="dash-radar-details"><summary>実数・順位・出典を見る</summary><div class="dash-radar-table" tabindex="0" role="region" aria-label="6項目の実数・順位・J3平均"><table><thead><tr><th>項目／単位</th><th>北九州</th><th id="dashRadarOtherName">対戦相手</th><th>J3平均</th><th>出典・集計更新</th></tr></thead><tbody id="dashRadarRows"></tbody></table></div></details>
+      <details class="dash-radar-details"><summary>計算方法・データの対象</summary><p class="dash-muted">2026/27 J3リーグ戦の公式公表の1試合平均を使用します。J3平均＝全20クラブの公表値合計÷20。換算値＝公表値÷同項目のJ3最大値×100（最大値が0なら0）。比較相手を変更しても尺度は共通です。同値は同順位。APTは秒で計算し、表示は分:秒。多さは戦い方の特徴を示し、面積は総合力や勝率を示しません。</p><p class="dash-muted">J3のスタッツは試合2〜3日後に公表されるため、公式結果との更新時点に差があります。表示中は5分ごとに保存データを再確認します。対象試合数は公式ランキングに記載がありません。</p></details>
+    </article>
     <article class="dash-card"><h2>昇格レース・勝点別クラブ分布</h2><p class="sub"></p><div class="points-race" tabindex="0" role="region" aria-label="勝点別クラブ分布（横スクロール）" id="dashPointsRace"></div></article>
     <article class="dash-card dash-venue-section" aria-labelledby="dashVenueTitle"><div class="dash-card-head"><div><span class="dash-label">HOME &amp; AWAY RECORDS</span><h2 id="dashVenueTitle">ホーム・アウェイ別の通算成績</h2></div><span class="dash-next-status">確定</span></div><div id="dashVenueRecords" class="dash-venue-grid" aria-live="polite"></div><p id="dashVenueNote" class="dash-muted"></p><p class="dash-muted"><span id="dashVenueUpdated"></span> ／ <a href="https://www.jleague.jp/j3/match/" target="_blank" rel="noopener">Jリーグ公式結果 ↗</a></p></article>
     <div class="dash-detail-row"><article class="dash-card" aria-labelledby="dashNextTitle"><div class="dash-card-head"><div><span class="dash-label">NEXT MATCH</span><h2 id="dashNextTitle">次の一戦</h2></div><span id="dashNextStatus" class="dash-next-status" aria-live="polite">日程確認中</span></div><div id="dashFixture"></div><div id="dashMatchProb"></div><a class="dash-next-link" href="https://www.jleague.jp/j3/match/" target="_blank" rel="noopener">公式日程・会場を確認 ↗</a><p id="dashCalendarNote" class="dash-muted"></p></article>
@@ -177,6 +185,7 @@ body.gd-view #trialInput,body.gd-view #trialInput+h3,body.gd-view #scenarios,bod
 <script src="official-api-config.js?v=2abf363444e1"></script>
 <script src="shared-results.js?v=7fc6302eb764"></script>
 <script src="forecast-insights.js?v=3aac95886a59"></script>
+<script src="team-radar.js?v=950d6e155d1a"></script>
 <script src="dashboard.js?v=412d2b555f48"></script>
 <script>
 const teams=['岐阜','愛媛','鹿児島','相模原','鳥取','FC大阪','長野','滋賀','熊本','栃木SC','琉球','讃岐','山口','奈良','高知','北九州','松本','金沢','群馬','福島'];
@@ -705,7 +714,7 @@ async function syncAutomaticResults(force=false){
   if(changed||J3Results.resultId(completed)!==J3Results.resultId()||DATA_AS_OF!==state.asOfDate){completed=J3Results.initialGames.map(g=>g.slice());DATA_AS_OF=state.asOfDate;refreshSavedResults();const used=new Set(confirmed().map(key));scenarios=scenarios.filter(g=>!used.has(key(g)));baseline=null;renderInitialAudit();renderScenarios();run();}else renderVerification();
   }finally{updateNextFixture();syncingOfficial=false;$('refreshOfficial').disabled=false;$('refreshOfficial').textContent=J3Results.canRefreshOfficial?'公式結果を更新':'保存済み結果を再読み込み';}
 }
-function renderDashboard(){if(!DASH_VIEW||typeof J3Dashboard==='undefined')return;const rows=liveRows([]);renderPointsRace(rows,$('dashPointsRace'));J3Dashboard.render({rows,games:confirmed(),datedGames:J3Results.officialMatches,baseline,lineCounts:baseline?baselineLineCounts:null,runs:+$('runs').value,next:fixtureCalendar?chooseNextFixture(fixtureCalendar):null,calendar:fixtureCalendar,calendarIssue,prematch:prematchForecast,asOfDate:DATA_AS_OF,feedState:J3Results.feedState,statusText:J3Results.statusText(),resultId:J3Results.resultId()});}
+function renderDashboard(){if(!DASH_VIEW||typeof J3Dashboard==='undefined')return;const rows=liveRows([]);renderPointsRace(rows,$('dashPointsRace'));if(typeof J3TeamRadar!=='undefined')J3TeamRadar.setContext({next:fixtureCalendar?chooseNextFixture(fixtureCalendar):null,calendar:fixtureCalendar,games:confirmed()});J3Dashboard.render({rows,games:confirmed(),datedGames:J3Results.officialMatches,baseline,lineCounts:baseline?baselineLineCounts:null,runs:+$('runs').value,next:fixtureCalendar?chooseNextFixture(fixtureCalendar):null,calendar:fixtureCalendar,calendarIssue,prematch:prematchForecast,asOfDate:DATA_AS_OF,feedState:J3Results.feedState,statusText:J3Results.statusText(),resultId:J3Results.resultId()});}
 $('refreshDashboard').onclick=async()=>{const button=$('refreshDashboard');button.disabled=true;button.textContent='確認中…';try{await Promise.allSettled([syncAutomaticResults(true),refreshFixtureCalendar()]);}finally{button.disabled=false;button.textContent='最新結果・日程を確認';renderDashboard();}};
 $('refreshOfficial').onclick=()=>syncAutomaticResults(true);
 setInterval(()=>{if(!document.hidden){syncAutomaticResults();refreshFixtureCalendar();}},300000);

@@ -59,6 +59,13 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(self.git(self.base, '--git-dir='+str(self.remote), 'show', 'main:team-stats.json'), 'new stats')
         self.assertEqual(self.git(self.base, '--git-dir='+str(self.remote), 'show', 'main:official-results.json'), 'old')
 
+    def test_stats_and_radar_publish_together_without_unrelated_changes(self):
+        (self.runner/'team-stats.json').write_text('new stats\n')
+        (self.runner/'radar-stats.json').write_text('six public metrics\n')
+        with patch.dict(os.environ, {'PUBLISH_TEAM_STATS':'true'}): publisher.publish()
+        self.assertEqual(self.git(self.base, '--git-dir='+str(self.remote), 'show', 'main:radar-stats.json'), 'six public metrics')
+        self.assertEqual(self.git(self.base, '--git-dir='+str(self.remote), 'show', 'main:official-results.json'), 'old')
+
     def test_normal_publish(self):
         sha = publisher.publish()
         self.assertEqual(self.git(self.base, '--git-dir='+str(self.remote), 'rev-parse', 'main'), sha)

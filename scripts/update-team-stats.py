@@ -5,6 +5,7 @@ import json
 import math
 import os
 import re
+import runpy
 import urllib.request
 import unicodedata
 from pathlib import Path
@@ -249,6 +250,7 @@ def collect(fetcher=None, detail_fetcher=None):
 def main():
     data = collect()
     save_stats(data, 'team-stats.json')
+    runpy.run_path(str(Path(__file__).with_name('update-radar-stats.py')), run_name='__main__')
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a') as handle:
             handle.write('changed=true\n')
