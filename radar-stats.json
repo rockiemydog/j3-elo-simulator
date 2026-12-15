@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "verified": true,
   "season": "2026/27",
-  "checkedAt": "2026-12-14T14:43:07.638029+00:00",
+  "checkedAt": "2026-12-15T14:18:08.779285+00:00",
   "metrics": [
     {
       "key": "goals",
       "metric": "score_per_game",
       "kind": "average",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/score_per_game/search-list/",
-      "updatedAt": "2026-12-11T14:17:00+09:00",
+      "updatedAt": "2026-12-15T17:19:00+09:00",
       "values": [
         {
           "club": "福島",
@@ -24,11 +24,7 @@
           "value": 1.8
         },
         {
-          "club": "FC大阪",
-          "value": 1.8
-        },
-        {
-          "club": "金沢",
+          "club": "愛媛",
           "value": 1.7
         },
         {
@@ -36,20 +32,24 @@
           "value": 1.7
         },
         {
-          "club": "愛媛",
-          "value": 1.6
+          "club": "琉球",
+          "value": 1.7
         },
         {
-          "club": "琉球",
+          "club": "FC大阪",
+          "value": 1.7
+        },
+        {
+          "club": "金沢",
           "value": 1.6
         },
         {
           "club": "岐阜",
-          "value": 1.5
+          "value": 1.6
         },
         {
           "club": "山口",
-          "value": 1.4
+          "value": 1.5
         },
         {
           "club": "長野",
@@ -57,22 +57,22 @@
         },
         {
           "club": "北九州",
-          "value": 1.2
-        },
-        {
-          "club": "滋賀",
-          "value": 1.1
+          "value": 1.3
         },
         {
           "club": "熊本",
-          "value": 1.1
+          "value": 1.2
+        },
+        {
+          "club": "松本",
+          "value": 1
+        },
+        {
+          "club": "滋賀",
+          "value": 1
         },
         {
           "club": "讃岐",
-          "value": 1.1
-        },
-        {
-          "club": "鳥取",
           "value": 1
         },
         {
@@ -80,7 +80,7 @@
           "value": 1
         },
         {
-          "club": "松本",
+          "club": "鳥取",
           "value": 0.9
         },
         {
@@ -89,7 +89,7 @@
         },
         {
           "club": "高知",
-          "value": 0.7
+          "value": 0.8
         }
       ]
     },
@@ -98,11 +98,11 @@
       "metric": "shoot_per_game",
       "kind": "average",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/shoot_per_game/search-list/",
-      "updatedAt": "2026-12-11T14:17:00+09:00",
+      "updatedAt": "2026-12-15T17:19:00+09:00",
       "values": [
         {
           "club": "相模原",
-          "value": 15.9
+          "value": 16
         },
         {
           "club": "鹿児島",
@@ -110,7 +110,7 @@
         },
         {
           "club": "金沢",
-          "value": 14.9
+          "value": 15.1
         },
         {
           "club": "山口",
@@ -118,30 +118,34 @@
         },
         {
           "club": "奈良",
-          "value": 13.9
-        },
-        {
-          "club": "栃木SC",
-          "value": 13.6
+          "value": 14
         },
         {
           "club": "福島",
-          "value": 13.3
+          "value": 13.4
         },
         {
           "club": "岐阜",
-          "value": 13.3
+          "value": 13.4
+        },
+        {
+          "club": "栃木SC",
+          "value": 13.4
         },
         {
           "club": "琉球",
-          "value": 13.2
+          "value": 13.3
         },
         {
           "club": "FC大阪",
-          "value": 13
+          "value": 13.3
         },
         {
           "club": "長野",
+          "value": 13
+        },
+        {
+          "club": "北九州",
           "value": 12.9
         },
         {
@@ -150,11 +154,7 @@
         },
         {
           "club": "愛媛",
-          "value": 12.7
-        },
-        {
-          "club": "北九州",
-          "value": 12.7
+          "value": 12.8
         },
         {
           "club": "滋賀",
@@ -162,15 +162,15 @@
         },
         {
           "club": "松本",
-          "value": 12.3
+          "value": 11.9
         },
         {
           "club": "高知",
-          "value": 11.5
+          "value": 11.9
         },
         {
           "club": "讃岐",
-          "value": 11.4
+          "value": 11.3
         },
         {
           "club": "鳥取",
@@ -178,7 +178,7 @@
         },
         {
           "club": "群馬",
-          "value": 10
+          "value": 9.9
         }
       ]
     },
@@ -187,47 +187,47 @@
       "metric": "cross_count_per_game",
       "kind": "average",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/cross_count_per_game/search-list/",
-      "updatedAt": "2026-12-11T14:17:00+09:00",
+      "updatedAt": "2026-12-15T17:19:00+09:00",
       "values": [
         {
           "club": "相模原",
-          "value": 22.6
-        },
-        {
-          "club": "松本",
-          "value": 18.9
-        },
-        {
-          "club": "岐阜",
-          "value": 18.4
+          "value": 22.3
         },
         {
           "club": "FC大阪",
+          "value": 18.4
+        },
+        {
+          "club": "松本",
+          "value": 18.2
+        },
+        {
+          "club": "岐阜",
           "value": 18.2
         },
         {
           "club": "鹿児島",
-          "value": 17.8
+          "value": 17.9
         },
         {
           "club": "金沢",
-          "value": 17.3
+          "value": 17.7
         },
         {
           "club": "愛媛",
-          "value": 16.4
+          "value": 17
         },
         {
           "club": "滋賀",
-          "value": 16.1
+          "value": 16.7
         },
         {
           "club": "高知",
-          "value": 15.8
+          "value": 16
         },
         {
           "club": "栃木SC",
-          "value": 15.6
+          "value": 16
         },
         {
           "club": "山口",
@@ -235,38 +235,38 @@
         },
         {
           "club": "熊本",
-          "value": 14.9
+          "value": 15.1
         },
         {
           "club": "奈良",
-          "value": 14.2
+          "value": 14.5
         },
         {
           "club": "琉球",
-          "value": 14.2
+          "value": 14.4
         },
         {
           "club": "福島",
           "value": 14
         },
         {
-          "club": "長野",
-          "value": 13.3
+          "club": "北九州",
+          "value": 13.6
         },
         {
-          "club": "北九州",
-          "value": 13.1
+          "club": "長野",
+          "value": 13.4
         },
         {
           "club": "群馬",
           "value": 11.6
         },
         {
-          "club": "讃岐",
+          "club": "鳥取",
           "value": 11.2
         },
         {
-          "club": "鳥取",
+          "club": "讃岐",
           "value": 11
         }
       ]
@@ -276,27 +276,27 @@
       "metric": "through_pass_count_per_game",
       "kind": "average",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/through_pass_count_per_game/search-list/",
-      "updatedAt": "2026-12-11T14:17:00+09:00",
+      "updatedAt": "2026-12-15T17:19:00+09:00",
       "values": [
         {
           "club": "福島",
-          "value": 17.5
+          "value": 17.3
         },
         {
           "club": "愛媛",
-          "value": 16.7
+          "value": 16.6
         },
         {
           "club": "琉球",
-          "value": 16.1
+          "value": 16.2
         },
         {
           "club": "岐阜",
-          "value": 15.2
+          "value": 15.1
         },
         {
           "club": "奈良",
-          "value": 14.6
+          "value": 14.8
         },
         {
           "club": "金沢",
@@ -304,7 +304,7 @@
         },
         {
           "club": "熊本",
-          "value": 13
+          "value": 13.1
         },
         {
           "club": "栃木SC",
@@ -312,51 +312,51 @@
         },
         {
           "club": "滋賀",
-          "value": 12
+          "value": 11.9
         },
         {
           "club": "山口",
-          "value": 11.5
+          "value": 11.6
         },
         {
           "club": "北九州",
           "value": 11.2
         },
         {
-          "club": "相模原",
-          "value": 10.3
+          "club": "高知",
+          "value": 10.4
         },
         {
-          "club": "高知",
-          "value": 10.3
+          "club": "相模原",
+          "value": 10.2
         },
         {
           "club": "長野",
           "value": 9.9
         },
         {
-          "club": "讃岐",
-          "value": 9.6
+          "club": "FC大阪",
+          "value": 9.7
         },
         {
-          "club": "松本",
+          "club": "讃岐",
           "value": 9.5
         },
         {
           "club": "鳥取",
-          "value": 9.5
-        },
-        {
-          "club": "FC大阪",
           "value": 9.4
         },
         {
-          "club": "群馬",
-          "value": 8.6
+          "club": "松本",
+          "value": 9.1
         },
         {
           "club": "鹿児島",
-          "value": 8.5
+          "value": 8.9
+        },
+        {
+          "club": "群馬",
+          "value": 8.7
         }
       ]
     },
@@ -365,31 +365,31 @@
       "metric": "chance_create_per_game",
       "kind": "average",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/chance_create_per_game/search-list/",
-      "updatedAt": "2026-12-11T14:17:00+09:00",
+      "updatedAt": "2026-12-15T17:19:00+09:00",
       "values": [
         {
           "club": "福島",
-          "value": 14.6
+          "value": 14.7
         },
         {
           "club": "奈良",
-          "value": 12.8
+          "value": 13.1
         },
         {
           "club": "金沢",
-          "value": 12.4
-        },
-        {
-          "club": "岐阜",
-          "value": 12
+          "value": 12.7
         },
         {
           "club": "琉球",
+          "value": 12.2
+        },
+        {
+          "club": "岐阜",
           "value": 11.9
         },
         {
           "club": "鹿児島",
-          "value": 11.8
+          "value": 11.6
         },
         {
           "club": "山口",
@@ -397,47 +397,47 @@
         },
         {
           "club": "熊本",
-          "value": 11.3
+          "value": 11.4
         },
         {
           "club": "相模原",
-          "value": 10.9
+          "value": 11.1
         },
         {
           "club": "愛媛",
-          "value": 10.8
+          "value": 11.1
         },
         {
           "club": "北九州",
-          "value": 10.3
+          "value": 10.4
         },
         {
           "club": "栃木SC",
-          "value": 10
+          "value": 10.1
         },
         {
           "club": "FC大阪",
-          "value": 9.8
-        },
-        {
-          "club": "滋賀",
-          "value": 9.6
+          "value": 9.7
         },
         {
           "club": "長野",
-          "value": 9.4
+          "value": 9.5
         },
         {
-          "club": "松本",
-          "value": 8.8
+          "club": "滋賀",
+          "value": 9.5
         },
         {
           "club": "高知",
-          "value": 8.8
+          "value": 8.9
+        },
+        {
+          "club": "松本",
+          "value": 8.6
         },
         {
           "club": "讃岐",
-          "value": 8.8
+          "value": 8.6
         },
         {
           "club": "鳥取",
@@ -445,7 +445,7 @@
         },
         {
           "club": "群馬",
-          "value": 7.6
+          "value": 7.5
         }
       ]
     },
@@ -454,87 +454,87 @@
       "metric": "apt_pg_rank",
       "kind": "average",
       "source": "https://www.jleague.jp/j3/stats/club/2026-27/apt_pg_rank/search-list/",
-      "updatedAt": "2026-12-11T14:17:00+09:00",
+      "updatedAt": "2026-12-15T17:19:00+09:00",
       "values": [
         {
           "club": "福島",
-          "value": 3538
-        },
-        {
-          "club": "愛媛",
-          "value": 3406
+          "value": 3543
         },
         {
           "club": "奈良",
-          "value": 3387
+          "value": 3399
+        },
+        {
+          "club": "愛媛",
+          "value": 3398
         },
         {
           "club": "熊本",
-          "value": 3333
+          "value": 3326
         },
         {
           "club": "高知",
-          "value": 3298
+          "value": 3308
         },
         {
           "club": "琉球",
+          "value": 3306
+        },
+        {
+          "club": "群馬",
           "value": 3289
         },
         {
           "club": "岐阜",
-          "value": 3280
-        },
-        {
-          "club": "群馬",
-          "value": 3272
+          "value": 3273
         },
         {
           "club": "鳥取",
-          "value": 3195
+          "value": 3215
         },
         {
           "club": "北九州",
-          "value": 3195
+          "value": 3215
         },
         {
           "club": "山口",
-          "value": 3191
+          "value": 3206
         },
         {
           "club": "滋賀",
-          "value": 3179
+          "value": 3180
         },
         {
           "club": "金沢",
-          "value": 3156
-        },
-        {
-          "club": "松本",
-          "value": 3069
+          "value": 3157
         },
         {
           "club": "讃岐",
-          "value": 3042
+          "value": 3052
+        },
+        {
+          "club": "松本",
+          "value": 3047
         },
         {
           "club": "栃木SC",
-          "value": 3034
+          "value": 3039
         },
         {
           "club": "長野",
-          "value": 3028
+          "value": 3036
         },
         {
           "club": "FC大阪",
-          "value": 2944
+          "value": 2918
         },
         {
           "club": "鹿児島",
-          "value": 2898
+          "value": 2883
         },
         {
           "club": "相模原",
-          "value": 2571
+          "value": 2563
         }
       ]
     }
