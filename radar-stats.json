@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "verified": true,
   "season": "2026/27",
-  "checkedAt": "2026-12-15T14:18:08.779285+00:00",
+  "checkedAt": "2026-12-16T08:45:45.357628+00:00",
   "metrics": [
     {
       "key": "goals",
@@ -24,6 +24,10 @@
           "value": 1.8
         },
         {
+          "club": "FC大阪",
+          "value": 1.7
+        },
+        {
           "club": "愛媛",
           "value": 1.7
         },
@@ -33,10 +37,6 @@
         },
         {
           "club": "琉球",
-          "value": 1.7
-        },
-        {
-          "club": "FC大阪",
           "value": 1.7
         },
         {
@@ -68,10 +68,6 @@
           "value": 1
         },
         {
-          "club": "滋賀",
-          "value": 1
-        },
-        {
           "club": "讃岐",
           "value": 1
         },
@@ -80,11 +76,15 @@
           "value": 1
         },
         {
-          "club": "鳥取",
-          "value": 0.9
+          "club": "滋賀",
+          "value": 1
         },
         {
           "club": "群馬",
+          "value": 0.9
+        },
+        {
+          "club": "鳥取",
           "value": 0.9
         },
         {
@@ -133,11 +133,11 @@
           "value": 13.4
         },
         {
-          "club": "琉球",
+          "club": "FC大阪",
           "value": 13.3
         },
         {
-          "club": "FC大阪",
+          "club": "琉球",
           "value": 13.3
         },
         {
@@ -145,11 +145,11 @@
           "value": 13
         },
         {
-          "club": "北九州",
+          "club": "熊本",
           "value": 12.9
         },
         {
-          "club": "熊本",
+          "club": "北九州",
           "value": 12.9
         },
         {
