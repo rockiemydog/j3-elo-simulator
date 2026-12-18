@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "verified": true,
   "season": "2026/27",
-  "checkedAt": "2026-12-18T05:45:31.074176+00:00",
+  "checkedAt": "2026-12-18T13:11:53.378346+00:00",
   "metrics": [
     {
       "key": "goals",
@@ -28,7 +28,7 @@
           "value": 1.7
         },
         {
-          "club": "愛媛",
+          "club": "琉球",
           "value": 1.7
         },
         {
@@ -36,7 +36,7 @@
           "value": 1.7
         },
         {
-          "club": "琉球",
+          "club": "愛媛",
           "value": 1.7
         },
         {
@@ -145,11 +145,11 @@
           "value": 13
         },
         {
-          "club": "熊本",
+          "club": "北九州",
           "value": 12.9
         },
         {
-          "club": "北九州",
+          "club": "熊本",
           "value": 12.9
         },
         {
